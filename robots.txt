@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hshsnoh-sketch.github.io/sitemap.xml
